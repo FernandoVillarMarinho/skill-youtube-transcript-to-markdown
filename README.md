@@ -66,11 +66,15 @@ that folder name unchanged — it must match the `name:` field in `SKILL.md`.
 
 ## Installation
 
-### Option 1 — One-click `.skill` file (Claude Cowork / desktop)
+### Option 1 — One-click `.skill` file (Claude Cowork / desktop) — recommended
 
-If a `youtube-transcript-to-markdown.skill` file is attached to a
-[Release](https://github.com/FernandoVillarMarinho/skill-youtube-transcript-to-markdown/releases),
-download it and open it — the Claude desktop app shows a **Save skill** button.
+Download the packaged skill and open it — the Claude desktop app shows a
+**Save skill** button:
+
+- **Latest:** [`youtube-transcript-to-markdown.skill`](https://github.com/FernandoVillarMarinho/skill-youtube-transcript-to-markdown/releases/latest/download/youtube-transcript-to-markdown.skill)
+- **All releases:** [Releases page](https://github.com/FernandoVillarMarinho/skill-youtube-transcript-to-markdown/releases)
+  ([`v1.0.0`](https://github.com/FernandoVillarMarinho/skill-youtube-transcript-to-markdown/releases/tag/v1.0.0))
+
 (A `.skill` file is just a zip of the skill folder with a `.skill` extension.)
 
 ### Option 2 — Clone from GitHub (Claude Code / any agent)
