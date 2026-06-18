@@ -1,0 +1,24 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Packaged build artifacts — distribute via Releases, not the tree
+*.skill
+*.bundle
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local environment / secrets (never commit these)
+.env
+.env.*
+*.log
+venv/
+.venv/
+node_modules/
